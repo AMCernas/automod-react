@@ -1,0 +1,14 @@
+/* Main App styles */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.app__main {
+  flex: 1;
+  padding-top: 0;
+  background-color: var(--color-bg-primary);
+}
