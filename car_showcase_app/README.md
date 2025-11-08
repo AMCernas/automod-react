@@ -148,4 +148,4 @@ MIT
 
 ## Author
 
-Built with ❤️ following modern React best practices
+AM
